@@ -249,9 +249,10 @@ main,.site-footer { position: relative; z-index: 2; }
 .footer-copy { flex: 1; }
 .footer-link { display: flex; align-items: center; gap: 8px; color: #aaa9be; transition: color .2s ease; }
 .footer-link:hover { color: var(--ice); }
-.reveal { opacity: 0; transform: translateY(23px); transition: opacity .74s cubic-bezier(.2,.75,.25,1),transform .74s cubic-bezier(.2,.75,.25,1); }
+.reveal { opacity: 1; transform: none; transition: opacity .74s cubic-bezier(.2,.75,.25,1),transform .74s cubic-bezier(.2,.75,.25,1); }
+.js-ready .reveal:not(.is-visible) { opacity: 0; transform: translateY(23px); }
 .reveal--delay { transition-delay: .14s; }
-.reveal.is-visible { opacity: 1; transform: translateY(0); }
+.js-ready .reveal.is-visible { opacity: 1; transform: translateY(0); }
 [data-tilt] { will-change: transform; }
 @keyframes aurora-drift { from { transform: translate(-12px,-8px) scale(.94); } to { transform: translate(27px,21px) scale(1.06); } }
 @keyframes star-breathe { from { opacity: .2; transform: scale(.6); } to { opacity: .8; transform: scale(1.45); } }

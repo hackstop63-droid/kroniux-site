@@ -108,3 +108,4 @@ if ("IntersectionObserver" in window) {
   }, { rootMargin: "-24% 0px -62% 0px" });
   sections.forEach(function (section) { navObserver.observe(section); });
 }
+document.documentElement.classList.add("js-ready");
