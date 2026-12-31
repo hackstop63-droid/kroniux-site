@@ -3,167 +3,209 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071014">
-  <meta name="description" content="Kroniux Earth: una IA para Android con chat local, modos de respuesta y modelos opcionales.">
-  <meta property="og:title" content="Kroniux Earth — IA a tu ritmo">
-  <meta property="og:description" content="Chat local, controles claros y modelos que eliges tú.">
+  <meta name="theme-color" content="#090910">
+  <meta name="description" content="Kroniux Earth: un espacio personal de IA para Android, con chat local y modelos opcionales.">
+  <meta property="og:title" content="Kroniux Earth — piensa a tu ritmo">
+  <meta property="og:description" content="Chat local, modos de respuesta y modelos que eliges tú.">
   <meta property="og:type" content="website">
-  <title>Kroniux Earth — IA a tu ritmo</title>
+  <title>Kroniux Earth — piensa a tu ritmo</title>
+  <link rel="icon" type="image/svg+xml" href="assets/kroniux-mark.svg">
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
 <body>
-  <div class="page-progress" aria-hidden="true"><span></span></div>
-  <div class="ambient ambient--mint" aria-hidden="true"></div>
-  <div class="ambient ambient--blue" aria-hidden="true"></div>
-  <div class="ambient ambient--violet" aria-hidden="true"></div>
+  <div class="scroll-meter" aria-hidden="true"><i></i></div>
+  <div class="starfield" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="aurora aurora--one" aria-hidden="true"></div>
+  <div class="aurora aurora--two" aria-hidden="true"></div>
+  <div class="aurora aurora--three" aria-hidden="true"></div>
   <div class="grain" aria-hidden="true"></div>
 
-  <header class="site-header glass">
-    <a class="brand" href="#inicio" aria-label="Kroniux, inicio">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 48 48" fill="none">
-          <circle class="brand-mark__orbit" cx="24" cy="24" r="18"/>
-          <path class="brand-mark__path" d="M17 13v22m0-11 15-11M17 24l16 11"/>
-          <circle class="brand-mark__spark" cx="35" cy="12" r="2"/>
-        </svg>
-      </span>
-      <span class="brand__word">KRONIUX<span>EARTH · ANDROID AI</span></span>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Kroniux Earth, inicio">
+      <span class="brand__mark"><img src="assets/kroniux-mark.svg" width="42" height="42" alt=""></span>
+      <span class="brand__name">KRONIUX<span>EARTH / PERSONAL AI</span></span>
     </a>
-    <button class="menu-toggle glass" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
-      <span></span><span></span>
-    </button>
-    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú"><i></i><i></i></button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación">
       <a href="#experiencia">Experiencia</a>
+      <a href="#ritmo">Tu ritmo</a>
       <a href="#privacidad">Privacidad</a>
-      <a class="nav-download" href="#descarga">Descargar <span aria-hidden="true">↓</span></a>
+      <a class="site-nav__download" href="#descarga">Descargar <span aria-hidden="true">↘</span></a>
     </nav>
   </header>
 
   <main id="inicio">
-    <section class="hero section-wrap">
+    <section class="hero page-wrap">
       <div class="hero__copy reveal">
-        <div class="eyebrow glass"><span class="status-dot"></span> IA PERSONAL · ANDROID</div>
-        <h1>Piensa a tu ritmo.<br><span>Habla con Kroniux.</span></h1>
-        <p class="hero__lead">Una experiencia de chat para tu teléfono, con respuesta local, controles sencillos y modelos opcionales que eliges tú.</p>
+        <span class="eyebrow"><i></i> UN ESPACIO PERSONAL DE IA</span>
+        <h1>Ideas en órbita.<br><span>Respuestas a tu ritmo.</span></h1>
+        <p class="hero__lead">Kroniux Earth pone una conversación de IA en tu Android, con chat local y controles para elegir cómo responde.</p>
         <div class="hero__actions">
-          <a class="button button--primary" href="#descarga">Descargar Kroniux <span aria-hidden="true">↓</span></a>
-          <a class="button button--outline" href="#experiencia">Conocer la app <span aria-hidden="true">↘</span></a>
+          <a class="button button--bright" href="#descarga">Conocer Kroniux <span aria-hidden="true">↘</span></a>
+          <a class="button button--quiet" href="#experiencia">Explorar funciones <span aria-hidden="true">↓</span></a>
         </div>
-        <div class="hero__note"><span class="release-pulse" aria-hidden="true"></span><span>Release Android 1.0.0</span><i>·</i><span>ARM64</span></div>
+        <div class="hero__meta"><span class="meta-dot"></span><span>ANDROID 13+</span><b></b><span>ARM64</span><b></b><span>RELEASE 1.0.0</span></div>
       </div>
 
-      <div class="hero-art reveal reveal--late" data-tilt aria-label="Visual abstracto animado de Kroniux">
-        <div class="hero-art__halo hero-art__halo--outer" aria-hidden="true"></div>
-        <div class="hero-art__halo hero-art__halo--inner" aria-hidden="true"></div>
-        <div class="orbit orbit--one" aria-hidden="true"><i></i></div>
-        <div class="orbit orbit--two" aria-hidden="true"><i></i></div>
-        <div class="core">
-          <div class="core__shine" aria-hidden="true"></div>
-          <span class="core__symbol">K</span>
-          <span class="core__ring core__ring--one" aria-hidden="true"></span>
-          <span class="core__ring core__ring--two" aria-hidden="true"></span>
+      <div class="presence-stage reveal reveal--delay" data-tilt>
+        <div class="presence-stage__grid" aria-hidden="true"></div>
+        <div class="presence-orbit presence-orbit--wide" aria-hidden="true"><i></i></div>
+        <div class="presence-orbit presence-orbit--thin" aria-hidden="true"><i></i></div>
+        <div class="presence-orbit presence-orbit--tilt" aria-hidden="true"><i></i></div>
+        <div class="presence">
+          <svg class="presence__shape" viewBox="0 0 300 300" fill="none" aria-label="Figura cristalina animada">
+            <defs>
+              <radialGradient id="bodyGlow" cx="0" cy="0" r="1" gradientTransform="matrix(104 137 -126 96 102 72)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F4F1FF"/><stop offset=".27" stop-color="#B7B0FF"/><stop offset=".62" stop-color="#6569B8"/><stop offset="1" stop-color="#202138"/>
+              </radialGradient>
+              <linearGradient id="bodyEdge" x1="51" x2="244" y1="47" y2="251" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F6F3FF" stop-opacity=".88"/><stop offset=".45" stop-color="#9A9DFF" stop-opacity=".38"/><stop offset="1" stop-color="#6DE2EC" stop-opacity=".48"/>
+              </linearGradient>
+              <linearGradient id="face" x1="116" x2="186" y1="133" y2="185" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#11121D"/><stop offset="1" stop-color="#1A1A2B"/>
+              </linearGradient>
+              <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <path class="presence__tail" d="M149 231c-7 26 7 36 30 42-19 10-46 8-60-5 15-7 24-18 21-35" fill="#7376C8" fill-opacity=".36"/>
+            <path class="presence__body" d="M149 44c12 13 22 19 39 21 22 3 42 19 49 41 5 16 1 28 8 43 10 22 2 49-16 65-13 12-29 12-42 23-21 17-50 18-71 3-14-10-19-26-34-36-20-14-29-39-20-62 5-15 17-23 20-40 4-24 23-44 47-48 11-2 17-5 20-10Z" fill="url(#bodyGlow)" stroke="url(#bodyEdge)" stroke-width="2"/>
+            <path class="presence__facet" d="M149 44c9 18 15 46 8 70 11 12 29 20 47 22 19 2 33 9 41 13m-88-35c-13 19-34 31-61 36m61-36c-8 26-4 48 10 66m-10-66c25-6 44-1 65 12m-65-12c-16-14-22-32-8-70m18 136c-17 11-27 28-28 50m28-50c17 15 30 33 37 55m-37-55c24-1 41 6 58 20" stroke="#E8E7FF" stroke-opacity=".24" stroke-width="1.2"/>
+            <path class="presence__glint" d="M104 88c11-15 26-23 42-25" stroke="#FFF" stroke-opacity=".88" stroke-width="3" stroke-linecap="round" filter="url(#softGlow)"/>
+            <g class="presence__face">
+              <ellipse cx="124" cy="151" rx="7" ry="10" fill="url(#face)"/>
+              <ellipse cx="177" cy="151" rx="7" ry="10" fill="url(#face)"/>
+              <path d="M139 173c7 8 17 9 25 0" stroke="#151622" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="108" cy="169" r="3" fill="#FFB5D7" fill-opacity=".58"/>
+              <circle cx="193" cy="169" r="3" fill="#FFB5D7" fill-opacity=".58"/>
+            </g>
+            <path class="presence__spark" d="m226 78 4 9 9 4-9 4-4 9-4-9-9-4 9-4 4-9Z" fill="#C7D5FF"/>
+            <circle class="presence__spark-dot" cx="78" cy="116" r="3" fill="#90F4F1"/>
+          </svg>
+          <span class="presence__floor" aria-hidden="true"></span>
         </div>
-        <div class="float-card float-card--top glass">
-          <span class="float-card__icon" aria-hidden="true">✦</span>
-          <span><b>Kroniux Earth</b><small>LISTO PARA CONVERSAR</small></span>
-          <span class="float-card__pulse" aria-hidden="true"></span>
-        </div>
-        <div class="float-card float-card--bottom glass">
-          <span class="float-card__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-          <span><b>Tu ritmo</b><small>BÁSICO · NORMAL · ULTRA · MÁXIMO</small></span>
-        </div>
-        <div class="hero-art__caption"><span>01</span><i></i><span>LOCAL FIRST</span></div>
+        <div class="presence-label presence-label--one glass"><span class="label-icon label-icon--pulse" aria-hidden="true">✦</span><span><b>Kroniux Earth</b><small>AQUÍ PARA EXPLORAR CONTIGO</small></span><i></i></div>
+        <div class="presence-label presence-label--two glass"><span class="label-icon label-icon--sound" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><b>Tu conversación</b><small>PRIVADA EN MODO LOCAL</small></span></div>
+        <div class="stage-caption"><span>FIG. 01</span><i></i><span>KRONIUX PRESENCE</span></div>
       </div>
-      <a class="scroll-cue" href="#experiencia" aria-label="Bajar a la sección de experiencia"><span></span></a>
+      <a class="scroll-cue" href="#experiencia" aria-label="Bajar para explorar"><span></span></a>
     </section>
 
-    <section class="capability-strip" aria-label="Características">
-      <div class="capability-strip__track">
-        <span>CHAT LOCAL</span><i>✦</i><span>LIGHTUP</span><i>✦</i><span>SHADOW</span><i>✦</i><span>RESPUESTA A TU RITMO</span><i>✦</i><span>ANDROID</span><i>✦</i>
-        <span>CHAT LOCAL</span><i>✦</i><span>LIGHTUP</span><i>✦</i><span>SHADOW</span><i>✦</i><span>RESPUESTA A TU RITMO</span><i>✦</i><span>ANDROID</span><i>✦</i>
+    <section class="orbit-ticker" aria-label="Características de Kroniux">
+      <div class="orbit-ticker__track"><span>LOCAL FIRST</span><i>✳</i><span>LIGHTUP</span><i>✳</i><span>SHADOW</span><i>✳</i><span>ELIGE TU RITMO</span><i>✳</i><span>KRONIUX EARTH</span><i>✳</i><span>LOCAL FIRST</span><i>✳</i><span>LIGHTUP</span><i>✳</i><span>SHADOW</span><i>✳</i><span>ELIGE TU RITMO</span><i>✳</i><span>KRONIUX EARTH</span><i>✳</i></div>
+    </section>
+
+    <section class="experience section-wrap" id="experiencia">
+      <div class="section-intro reveal">
+        <span class="eyebrow eyebrow--plain">UN UNIVERSO QUE SE ADAPTA</span>
+        <h2>Pequeña en pantalla.<br><span>Grande en posibilidades.</span></h2>
+        <p>Conversación local, distintos niveles de respuesta y modelos opcionales que puedes elegir cuando los necesites.</p>
+      </div>
+      <div class="experience-grid">
+        <article class="experience-card experience-card--local glass reveal">
+          <div class="card-top"><span>01 / EN TU TELÉFONO</span><span class="card-symbol" aria-hidden="true">⌂</span></div>
+          <div class="local-art" aria-hidden="true">
+            <div class="local-art__moon"></div><div class="local-art__orbit local-art__orbit--a"></div><div class="local-art__orbit local-art__orbit--b"></div>
+            <div class="local-art__core">K</div><span class="local-art__node local-art__node--a"></span><span class="local-art__node local-art__node--b"></span>
+            <span class="local-art__tag">SIN RED</span>
+          </div>
+          <h3>Lo esencial<br>corre en local.</h3>
+          <p>El chat local usa el modelo incluido en tu dispositivo. No necesitas conexión para conversar con él.</p>
+          <span class="card-foot"><i></i> LOCAL EN EL DISPOSITIVO</span>
+        </article>
+        <article class="experience-card experience-card--level glass reveal reveal--delay">
+          <div class="card-top"><span>02 / FORMA DE RESPONDER</span><span class="card-symbol" aria-hidden="true">⌁</span></div>
+          <div class="level-art" aria-hidden="true"><span></span><span></span><span></span><span></span><div class="level-art__wave"></div></div>
+          <h3>Sin un único ritmo.</h3>
+          <p>Cambia el presupuesto de respuesta entre Básico, Normal, Ultra y Máximo.</p>
+          <span class="card-foot"><i></i> TÚ ELIGES EL NIVEL</span>
+        </article>
+        <article class="experience-card experience-card--models glass reveal">
+          <div class="card-top"><span>03 / MÁS MODELOS</span><span class="card-symbol" aria-hidden="true">⟡</span></div>
+          <div class="models-art" aria-hidden="true">
+            <div class="model-orbit model-orbit--a"></div><div class="model-orbit model-orbit--b"></div>
+            <div class="model-node model-node--earth"><b>E</b><span>EARTH</span></div>
+            <div class="model-node model-node--light"><b>L</b><span>LIGHTUP</span></div>
+            <div class="model-node model-node--shadow"><b>S</b><span>SHADOW</span></div>
+          </div>
+          <h3>Descarga solo<br>lo que quieras.</h3>
+          <p>LightUP y Shadow son opciones separadas. Descárgalas desde la app y ejecútalas en el teléfono.</p>
+          <span class="card-foot"><i></i> OPCIONALES · A DEMANDA</span>
+        </article>
       </div>
     </section>
 
-    <section class="section section-wrap" id="experiencia">
-      <div class="section-heading reveal">
-        <span class="eyebrow eyebrow--plain">LA EXPERIENCIA</span>
-        <h2>Simple al empezar.<br><span>Flexible al crecer.</span></h2>
-        <p>Kroniux reúne el chat y los controles que necesitas en una interfaz oscura, clara y cómoda para el teléfono.</p>
-      </div>
-      <div class="feature-grid">
-        <article class="feature-card feature-card--large glass reveal">
-          <div class="feature-card__top"><span class="feature-index">01 / CHAT</span><span class="feature-icon" aria-hidden="true">◌</span></div>
-          <div class="chat-visual" aria-hidden="true">
-            <div class="chat-line chat-line--user">¿Me ayudas a ordenar esta idea?</div>
-            <div class="chat-line chat-line--ai"><span></span><span></span><span></span></div>
-            <div class="chat-status"><i></i> RESPUESTA LOCAL</div>
+    <section class="rhythm-section" id="ritmo">
+      <div class="rhythm-glow" aria-hidden="true"></div>
+      <div class="rhythm-layout section-wrap">
+        <div class="rhythm-copy reveal">
+          <span class="eyebrow eyebrow--plain">NO TODAS LAS PREGUNTAS SON IGUALES</span>
+          <h2>Elige cuánto<br><span>quieres pensar.</span></h2>
+          <p>El selector de Kroniux cambia el presupuesto de respuesta. Pruébalo aquí para ver el movimiento; la selección de esta página es solo demostrativa.</p>
+          <div class="rhythm-hint"><span aria-hidden="true">↗</span> Un control. Cuatro ritmos.</div>
+        </div>
+        <div class="rhythm-console glass reveal reveal--delay" data-spotlight>
+          <div class="console-head"><span class="console-orb" aria-hidden="true">K</span><span><b>Profundidad de respuesta</b><small>KRONIUX EARTH / AJUSTE</small></span><span class="console-live"><i></i> LOCAL</span></div>
+          <div class="mode-switch" role="group" aria-label="Demostración del selector de respuesta">
+            <span class="mode-switch__glider" aria-hidden="true"></span>
+            <button type="button" aria-pressed="true" data-mode="Básico" data-copy="Para respuestas directas y cotidianas.">Básico</button>
+            <button type="button" aria-pressed="false" data-mode="Normal" data-copy="Un punto medio para explorar una idea.">Normal</button>
+            <button type="button" aria-pressed="false" data-mode="Ultra" data-copy="Más presupuesto para conectar detalles.">Ultra</button>
+            <button type="button" aria-pressed="false" data-mode="Máximo" data-copy="El mayor presupuesto disponible en este selector.">Máximo</button>
           </div>
-          <h3>Una conversación<br>que se siente tuya.</h3>
-          <p>Empieza con el modelo local incluido. El chat local funciona sin mandar tus mensajes a servidores.</p>
-        </article>
-        <article class="feature-card glass reveal reveal--late">
-          <div class="feature-card__top"><span class="feature-index">02 / RITMO</span><span class="feature-icon" aria-hidden="true">◷</span></div>
-          <div class="mode-visual" aria-hidden="true">
-            <span>BÁSICO</span><span>NORMAL</span><span class="mode-visual__active">ULTRA</span><span>MÁXIMO</span>
-            <i></i>
-          </div>
-          <h3>Tú eliges<br>el nivel.</h3>
-          <p>Cambia entre Básico, Normal, Ultra y Máximo. El selector ajusta el presupuesto de respuesta.</p>
-        </article>
-        <article class="feature-card glass reveal">
-          <div class="feature-card__top"><span class="feature-index">03 / MODELOS</span><span class="feature-icon" aria-hidden="true">✧</span></div>
-          <div class="model-visual" aria-hidden="true">
-            <div class="model-chip model-chip--light"><i></i><span>LightUP<small>EN EL TELÉFONO</small></span><b>↗</b></div>
-            <div class="model-chip model-chip--shadow"><i></i><span>Shadow<small>OPCIÓN AVANZADA</small></span><b>↗</b></div>
-          </div>
-          <h3>Más opciones,<br>cuando las quieras.</h3>
-          <p>LightUP y Shadow son descargas opcionales. Al elegirlos, se guardan en el dispositivo para uso local.</p>
-        </article>
+          <div class="mode-readout" aria-live="polite"><div class="mode-readout__line"><span id="mode-name">Básico</span><i></i><span>RESPUESTA</span></div><p id="mode-description">Para respuestas directas y cotidianas.</p></div>
+          <div class="thinking-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="console-foot"><span>ESTADO</span><b>LISTO PARA CONVERSAR</b><span class="console-foot__spark" aria-hidden="true">✦</span></div>
+        </div>
       </div>
     </section>
 
-    <section class="privacy-section" id="privacidad">
-      <div class="section-wrap privacy-layout">
-        <div class="privacy-copy reveal">
-          <span class="eyebrow eyebrow--plain">TÚ DECIDES</span>
-          <h2>Local cuando<br>quieres <span>privacidad.</span></h2>
-          <p>El chat local se procesa en el teléfono. Si activas la búsqueda web, la consulta actual se envía a DuckDuckGo para obtener resultados.</p>
-          <div class="privacy-pill glass"><span aria-hidden="true">●</span> Sin telemetría añadida por esta página</div>
-        </div>
-        <div class="privacy-panel glass reveal reveal--late">
-          <div class="privacy-panel__head"><span class="privacy-panel__mark" aria-hidden="true">K</span><span><b>Controles a la vista</b><small>CONFIGURACIÓN DE KRONIUX</small></span><span class="privacy-panel__dots" aria-hidden="true">•••</span></div>
-          <div class="setting-row"><span class="setting-icon" aria-hidden="true">⌘</span><span><b>Búsqueda web</b><small>Opcional · DuckDuckGo</small></span><span class="switch switch--off" aria-label="Representación visual, no interactiva"><i></i></span></div>
-          <div class="setting-row"><span class="setting-icon" aria-hidden="true">◉</span><span><b>Modelo local</b><small>Se ejecuta en el dispositivo</small></span><span class="switch switch--on" aria-label="Representación visual, no interactiva"><i></i></span></div>
-          <div class="setting-row"><span class="setting-icon" aria-hidden="true">✧</span><span><b>Shadow local</b><small>Modo avanzado · usa más recursos</small></span><span class="switch switch--off" aria-label="Representación visual, no interactiva"><i></i></span></div>
-          <div class="privacy-panel__foot"><span class="privacy-panel__lock" aria-hidden="true">◇</span><span>Las opciones avanzadas pueden usar más memoria, batería y generar calor.</span></div>
-        </div>
+    <section class="privacy-section section-wrap" id="privacidad">
+      <div class="privacy-title reveal"><span class="eyebrow eyebrow--plain">TU ESPACIO, TUS LÍMITES</span><h2>Conexión cuando la eliges.<br><span>Silencio cuando no.</span></h2></div>
+      <div class="privacy-grid">
+        <article class="privacy-card privacy-card--local glass reveal">
+          <div class="privacy-card__icon" aria-hidden="true">⌂</div><span class="privacy-card__index">LOCAL</span>
+          <h3>El chat vive<br>en tu dispositivo.</h3>
+          <p>En modo local, los mensajes se procesan en el teléfono y no se envían a servidores.</p>
+          <div class="privacy-route"><span>POCO</span><i></i><b>KRONIUX</b><span class="route-lock">◇</span></div>
+        </article>
+        <article class="privacy-card privacy-card--web glass reveal reveal--delay">
+          <div class="privacy-card__icon" aria-hidden="true">↗</div><span class="privacy-card__index">WEB / OPCIONAL</span>
+          <h3>Busca solo<br>cuando lo pidas.</h3>
+          <p>Al activar la búsqueda, se envía la consulta actual a DuckDuckGo. Google sigue pendiente de configuración.</p>
+          <div class="privacy-route"><span>CONSULTA</span><i></i><b>DUCKDUCKGO</b><span class="route-lock route-lock--web">↗</span></div>
+        </article>
+        <article class="privacy-card privacy-card--shadow glass reveal">
+          <div class="privacy-card__icon" aria-hidden="true">◈</div><span class="privacy-card__index">SHADOW / AVANZADO</span>
+          <h3>Más potencia.<br>Más recursos.</h3>
+          <p>Shadow local es opcional y usa más memoria, batería y temperatura. El modo Mac usa conexión HTTPS en tu red local.</p>
+          <div class="privacy-route"><span>TÚ DECIDES</span><i></i><b>SHADOW</b><span class="route-lock">◇</span></div>
+        </article>
       </div>
     </section>
 
     <section class="download-section section-wrap" id="descarga">
-      <div class="download-card glass reveal">
-        <div class="download-orb" aria-hidden="true"><div class="download-orb__ring"></div><span>K</span></div>
-        <div class="download-intro">
-          <span class="eyebrow eyebrow--plain">KRONIUX PARA ANDROID</span>
-          <h2>Empieza con<br><span>Kroniux Earth.</span></h2>
-          <p>Descarga la versión release para Android. El botón abre la descarga oficial de esta versión.</p>
-          <div class="download-facts"><span>VERSION <b>1.0.0</b></span><i></i><span>ABI <b>ARM64</b></span><i></i><span>ANDROID <b>13+</b></span></div>
+      <div class="download-panel reveal" data-spotlight>
+        <div class="download-panel__backdrop" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="download-identity">
+          <div class="download-glyph" aria-hidden="true"><i>K</i><span></span></div>
+          <div class="download-identity__copy"><span class="eyebrow eyebrow--plain">KRONIUX EARTH / RELEASE</span><h2>Comienza<br>tu órbita.</h2><p>La app de Kroniux para Android. Descarga el APK release público.</p></div>
         </div>
-        <div class="download-action">
-          <div class="download-size"><span>APK RELEASE</span><b>≈ 531 MB</b></div>
-          <a class="button button--primary button--download" href="https://github.com/hackstop63-droid/kroniux-site/releases/download/v1.0.0/Kroniux-1.0.0-release.apk?download=1" download="Kroniux-1.0.0-release.apk">Descargar APK <span aria-hidden="true">↓</span></a>
-          <a class="download-source" href="https://github.com/hackstop63-droid/kroniux-site/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">Ver release y detalles <span aria-hidden="true">↗</span></a>
-          <small>La descarga puede tardar por el tamaño del archivo.</small>
+        <div class="download-details">
+          <div class="release-badge"><span class="release-badge__dot"></span><span>VERSIÓN <b>1.0.0</b></span><span>STABLE</span></div>
+          <div class="release-stats"><div><small>FORMATO</small><b>APK</b></div><div><small>ARQUITECTURA</small><b>ARM64</b></div><div><small>ANDROID</small><b>13+</b></div></div>
+          <a class="button button--download" href="https://github.com/hackstop63-droid/kroniux-site/releases/download/v1.0.0/Kroniux-1.0.0-release.apk?download=1" download="Kroniux-1.0.0-release.apk"><span>Descargar Kroniux</span><b aria-hidden="true">↓</b></a>
+          <div class="release-foot"><span>≈ 531 MB · descarga desde GitHub</span><a href="https://github.com/hackstop63-droid/kroniux-site/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">Detalles de la release <b aria-hidden="true">↗</b></a></div>
         </div>
       </div>
+      <p class="download-note">El archivo es grande; el tiempo de descarga depende de tu conexión.</p>
     </section>
   </main>
 
-  <footer class="site-footer section-wrap">
-    <a class="footer-brand" href="#inicio"><span class="footer-brand__mark" aria-hidden="true">K</span><span>KRONIUX EARTH<small>IA PERSONAL · ANDROID</small></span></a>
-    <span class="footer-copy">Una experiencia local, a tu ritmo.</span>
-    <a class="footer-link" href="https://github.com/hackstop63-droid/kroniux-site" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+  <footer class="site-footer page-wrap">
+    <a class="footer-brand" href="#inicio"><img src="assets/kroniux-mark.svg" alt="" width="30" height="30"><span>KRONIUX EARTH<small>HECHO PARA PENSAR EN MOVIMIENTO</small></span></a>
+    <span class="footer-line"></span>
+    <span class="footer-copy">IA personal para Android.</span>
+    <a class="footer-link" href="https://github.com/hackstop63-droid/kroniux-site" target="_blank" rel="noopener noreferrer">Código y releases <b aria-hidden="true">↗</b></a>
   </footer>
 </body>
 </html>
